@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "/Users/johnlegoat/secret-agent-launch/index.html"
+        ],
+        "createdAt": "2026-11-04T01:33:19.002Z",
+        "reason": "agent: HyperFrames video composition; #cap pill centers its text with a 96px line-height inside a 96px-tall box (about 26px clear above and below, 44px at the sides), checked in the rendered frames"
+      },
+      {
+        "rule": "buried-raster",
+        "value": "*",
+        "files": [
+          "/Users/johnlegoat/secret-agent-launch/index.html"
+        ],
+        "createdAt": "2026-11-04T01:33:19.018Z",
+        "reason": "agent: #end-logo starts at opacity 0 on purpose and the GSAP timeline animates it to 1 at 4.05s; fully visible on the end card of the rendered MP4"
+      }
+    ]
+  }
+}
